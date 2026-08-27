@@ -30,12 +30,12 @@ type ModelPrice struct {
 
 // Estimate is the cost of a single request in USD.
 type Estimate struct {
-	Model        string
-	InputTokens  int
-	OutputTokens int
-	InputUSD     float64
-	OutputUSD    float64
-	TotalUSD     float64
+	Model        string  `json:"model"`
+	InputTokens  int     `json:"input_tokens"`
+	OutputTokens int     `json:"output_tokens"`
+	InputUSD     float64 `json:"input_usd"`
+	OutputUSD    float64 `json:"output_usd"`
+	TotalUSD     float64 `json:"total_usd"`
 }
 
 // KnownModels returns catalog keys in a stable order.
